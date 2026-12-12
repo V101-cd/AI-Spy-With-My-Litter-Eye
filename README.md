@@ -1,5 +1,5 @@
 # AI-Spy-With-My-Litter-Eye
-University Final Year Project- final code and data
+This code (and associated data) was produced as part of a University Final Year Project.
 
 ## Visualising the t-SNE and silhouette score plots of the images
 1. Download the contents of both the _Code_ and _Trained models_ directories. Ensure these are stored within the same local directory on your machine.
